@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bambi Kamera</title>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; background: #111; color: #fff; }
+    video { width: 100%; max-height: 55vh; border-radius: 12px; background: #000; object-fit: cover; }
+    button { width: 100%; padding: 14px; margin-top: 12px; font-size: 16px; border: 0; border-radius: 10px; background: #22c55e; color: #000; font-weight: 700; }
+    .card { margin-top: 14px; padding: 14px; border-radius: 12px; background: #1e1e1e; }
+  </style>
+</head>
+<body>
+  <video id="cam" autoplay playsinline muted></video>
+  <button id="scanBtn">Etiketi / Modeli Tara</button>
+  <div id="result" class="card">Kamerayı ürün adına veya etiketine tut.</div>
+  <canvas id="snap" hidden></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
